@@ -19,7 +19,7 @@
 
 <!-- ═══════════════ ANIMATED SIGNAL ═══════════════ -->
 <p align="center">
-  <img src="./assets/signal-wave.svg" alt="Animated signal waveform and FFT spectrum" width="100%"/>
+  <img src="https://raw.githubusercontent.com/soundhar0619/soundhar0619/main/signal-wave.svg" alt="Animated signal waveform and FFT spectrum" width="100%"/>
 </p>
 
 ---
